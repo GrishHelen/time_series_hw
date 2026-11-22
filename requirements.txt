@@ -3,6 +3,9 @@ pandas
 matplotlib
 scipy
 statsmodels>=0.15,<0.16
+scikit-learn
+utilsforecast>=0.2.17,<0.3
+ipython
 PyWavelets
 openpyxl
 ucimlrepo
