@@ -1,0 +1,48 @@
+{
+  "context_length": 28,
+  "prediction_length": 14,
+  "seed": 42,
+  "cpu_threads": 4,
+  "individual_sku_fraction": 0.9,
+  "peak_experiment": {
+    "reference": "DeepAR NB, 18 эпох",
+    "mse_weights": [0.01, 0.1],
+    "global_mse_weight": 0.1,
+    "weekly_lags": [1, 7],
+    "pinball_tolerance": 0.02
+  },
+  "base_params": {
+    "freq": "D",
+    "lags_seq": [1],
+    "lr": 0.001,
+    "num_feat_static_cat": 1,
+    "embedding_dimension": [8],
+    "scaling": true,
+    "default_scale": 1.0,
+    "num_parallel_samples": 100
+  },
+  "trainer_kwargs": {
+    "accelerator": "cpu",
+    "logger": false,
+    "enable_progress_bar": false,
+    "enable_model_summary": false
+  },
+  "models": {
+    "DeepAR (семинар)": {
+      "num_layers": 2,
+      "hidden_size": 40,
+      "dropout_rate": 0.1,
+      "batch_size": 128,
+      "num_batches_per_epoch": 30,
+      "max_epochs": 5
+    },
+    "DeepAR (ДЗ)": {
+      "num_layers": 1,
+      "hidden_size": 32,
+      "dropout_rate": 0.0,
+      "batch_size": 64,
+      "num_batches_per_epoch": 60,
+      "max_epochs": 18
+    }
+  }
+}
