@@ -13,3 +13,5 @@ Jinja2
 gluonts[torch]==0.16.3
 lightning==2.4.0
 torch==2.8.0
+neuralforecast==3.1.9
+pyarrow==23.0.1

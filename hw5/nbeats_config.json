@@ -1,0 +1,21 @@
+{
+  "h": 14,
+  "input_size": 28,
+  "stack_types": ["trend", "seasonality"],
+  "n_blocks": [1, 1],
+  "mlp_units": [[64, 64], [64, 64]],
+  "n_basis": 2,
+  "n_harmonics": 3,
+  "scaler_type": "identity",
+  "start_padding_enabled": true,
+  "batch_size": 32,
+  "windows_batch_size": 256,
+  "learning_rate": 0.001,
+  "random_seed": 42,
+  "accelerator": "cpu",
+  "devices": 1,
+  "training_steps": [100, 300],
+  "enable_progress_bar": false,
+  "logger": false,
+  "enable_checkpointing": false
+}
